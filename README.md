@@ -4,7 +4,7 @@ I have extensive experience working with public cloud platforms (GCP and AWS), a
 
 ## Apps
 
-Outside of work, I design and ship indie apps for iPhone, iPad and Mac.
+Outside of work, I build apps for iPhone, iPad and Mac.
 
 | | App | What it does | Get it |
 |---|---|---|---|
